@@ -22,10 +22,10 @@ The app connects to a Supabase PostgreSQL database containing player stats and c
 
 | Page | Description | Audience |
 |---|---|---|
-| [[App Features]] | Walkthrough of every feature in the app | Users & analysts |
-| [[Data Dictionary]] | Every database column explained | Developers & analysts |
-| [[Architecture and Local Dev]] | How to run the app locally and how the code is structured | Collaborators |
-| [[Data Pipeline]] | How player data is built and loaded into Supabase | Collaborators |
+| [[App-Features]] | Walkthrough of every feature in the app | Users & analysts |
+| [[Data-Dictionary]] | Every database column explained | Developers & analysts |
+| [[Architecture-and-Local-Dev]] | How to run the app locally and how the code is structured | Collaborators |
+| [[Data-Pipeline]] | How player data is built and loaded into Supabase | Collaborators |
 
 ---
 
